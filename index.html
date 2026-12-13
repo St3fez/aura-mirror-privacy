@@ -7,18 +7,18 @@
   <style>
     :root {
       color-scheme: light;
-      --bg: #f6efe7;
+      --bg: #f6f1f5;
       --card: rgba(255,255,255,0.82);
-      --ink: #241816;
-      --soft: #6c5a57;
-      --accent: #c98e78;
-      --border: rgba(36,24,22,0.08);
+      --ink: #1f1428;
+      --soft: #56465f;
+      --accent: #c2457a;
+      --border: rgba(31,20,40,0.09);
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
       font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      background: linear-gradient(180deg, #f8f1ea 0%, var(--bg) 100%);
+      background: linear-gradient(180deg, #fcf9fc 0%, var(--bg) 100%);
       color: var(--ink);
       line-height: 1.6;
       padding: 32px 16px 56px;
@@ -32,7 +32,7 @@
       border: 1px solid var(--border);
       border-radius: 24px;
       padding: 24px;
-      box-shadow: 0 20px 50px rgba(26, 18, 16, 0.07);
+      box-shadow: 0 20px 50px rgba(42, 21, 54, 0.08);
       backdrop-filter: blur(10px);
       margin-bottom: 18px;
     }
@@ -59,7 +59,7 @@
       font-size: 0.95rem;
       color: var(--soft);
     }
-    a { color: #7a4d3f; }
+    a { color: #7a3f6e; }
     .note {
       border-left: 4px solid var(--accent);
       padding-left: 14px;
@@ -73,7 +73,7 @@
       <div class="eyebrow">Aura Mirror</div>
       <h1>Privacy Policy</h1>
       <p>This policy applies to the Aura Mirror Android app.</p>
-      <p class="meta"><strong>Last updated:</strong> March 29, 2026</p>
+      <p class="meta"><strong>Last updated:</strong> December 13, 2026</p>
     </section>
 
     <section class="grid">
@@ -88,6 +88,7 @@
           <li>Mirror photos created by the user</li>
           <li>Session notes and guided answers entered by the user</li>
           <li>Local preferences such as language and mirror settings</li>
+          <li>A local count of app opens and, if you make a contribution, the date until which the support reminder stays hidden. Both stay on the device.</li>
         </ul>
       </article>
     </section>
@@ -106,7 +107,8 @@
         <ul>
           <li><strong>Camera:</strong> used to show the live mirror and create mirror captures</li>
           <li><strong>Vibration / haptics:</strong> used for tactile feedback in the interface</li>
-          <li><strong>Internet:</strong> used only for opening external links and app/runtime dependencies; user mirror content is not synced to a cloud account in the current version</li>
+          <li><strong>Internet:</strong> used for opening external links, for the optional Google Play contribution, and for app/runtime dependencies; user mirror content is not synced to a cloud account in the current version</li>
+          <li><strong>Google Play Billing:</strong> used only to offer the optional contribution described below</li>
         </ul>
       </article>
       <article class="card">
@@ -117,7 +119,8 @@
 
     <section class="card">
       <h2>Third-party services and external links</h2>
-      <p>The app can open external shopping links in the user’s browser, such as Amazon category pages. When a user opens an external link, that third-party website operates under its own privacy policy and terms.</p>
+      <p><strong>Optional contribution.</strong> Aura Mirror is free, with no ads and no paywall. The app occasionally offers an optional one-time contribution through Google Play Billing. The payment is handled entirely by Google Play under Google’s own terms and privacy policy. Aura Mirror never receives or stores card or payment details; it only learns that the purchase completed, so it can hide the reminder for about three months. A contribution does not unlock or change any feature.</p>
+      <p><strong>Shopping links and Amazon Associates.</strong> The app can open external shopping links in the user’s browser or in the Amazon app, such as Amazon search pages for makeup accessories. As an Amazon Associate I earn from qualifying purchases. These links contain my Associates tracking ID, which lets Amazon credit a purchase to the app at no extra cost to you. The app does not send your photos, notes, saved sessions or other personal data to Amazon. Once a link is opened, that third-party website or app operates under its own privacy policy and terms.</p>
       <p>Aura Mirror is not a medical, dermatology, or diagnostic product.</p>
     </section>
 
@@ -142,6 +145,8 @@
         <li>Nessun backup cloud richiesto</li>
         <li>Nessuna diagnosi medica o dermatologica</li>
         <li>I link shopping esterni si aprono nel browser e seguono le policy del relativo sito</li>
+        <li>In qualità di Affiliato Amazon, ricevo un guadagno dagli acquisti idonei: i link Amazon contengono il nostro ID di tracciamento, senza costi aggiuntivi per te e senza inviare foto, note o dati personali</li>
+        <li>L'app è gratuita e senza pubblicità; un contributo facoltativo una tantum è gestito interamente da Google Play, che non condivide con l'app i dati di pagamento</li>
       </ul>
     </section>
   </main>
